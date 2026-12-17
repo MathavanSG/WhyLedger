@@ -47,14 +47,14 @@ For the local checkout:
 python -m pip install .
 ```
 
-Once the official release is available on PyPI:
+From PyPI:
 
 ```sh
 python -m pip install whyledger
 python -m pip install --upgrade whyledger  # update an existing install
 ```
 
-For MCP, install `'whyledger[mcp]'` after release or `'.[mcp]'` from the checkout. Start `whyledger serve` from your repository root. An agent with shell access can use the same operations through the commands below. See the [MCP example](examples/mcp.json) for clients that support a working-directory setting.
+WhyLedger includes MCP support starting with version 0.1.1. Start `whyledger serve` from your repository root. An agent with shell access can use the same operations through the commands below. See the [MCP example](examples/mcp.json) for clients that support a working-directory setting.
 
 ## Tools
 

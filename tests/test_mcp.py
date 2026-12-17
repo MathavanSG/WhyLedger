@@ -1,4 +1,3 @@
-import importlib.util
 import json
 import os
 import sys
@@ -9,7 +8,6 @@ from pathlib import Path
 import whyledger
 
 
-@unittest.skipUnless(importlib.util.find_spec("mcp"), "MCP extra not installed")
 class TransportTest(unittest.IsolatedAsyncioTestCase):
     async def test_save_then_search_and_list_in_fresh_stdio_session(self):
         from mcp import ClientSession, StdioServerParameters

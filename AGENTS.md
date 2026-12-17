@@ -7,10 +7,10 @@ One repository has one ledger. Use the WhyLedger MCP tools when they are already
 Check for `whyledger` in the current environment. For a published WhyLedger release, install or update from PyPI in a virtual environment.
 
 ```sh
-python -m pip install --upgrade whyledger
+python -m pip install --upgrade "whyledger>=0.1.1"
 ```
 
-For MCP support, install `'whyledger[mcp]'` instead. Use the packaged release only once WhyLedger is published on the project's official PyPI page. For an unreleased checkout, install the supplied source directory with `python -m pip install /path/to/WhyLedger`. Use the selected environment's Python and WhyLedger executables.
+WhyLedger includes MCP support starting with version 0.1.1. Use the packaged release only once WhyLedger is published on the project's official PyPI page. For an unreleased checkout, install the supplied source directory with `python -m pip install /path/to/WhyLedger`. Use the selected environment's Python and WhyLedger executables.
 
 ## Use the ledger
 

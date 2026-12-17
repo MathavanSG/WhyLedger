@@ -26,10 +26,6 @@ def main(argv: list[str] | None = None) -> int:
             workdir,
         )
         if args.command == "serve":
-            try:
-                import mcp  # noqa: F401
-            except ImportError as exc:
-                raise ValueError("MCP requires pip install '.[mcp]'") from exc
             from .server import serve
             serve(Memory(project))
             return 0
