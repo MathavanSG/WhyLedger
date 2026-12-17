@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "whyledger": {
+      "command": "/absolute/path/to/whyledger-install/.venv/bin/whyledger",
+      "args": ["serve"],
+      "cwd": "/absolute/path/to/your-repository"
+    }
+  }
+}

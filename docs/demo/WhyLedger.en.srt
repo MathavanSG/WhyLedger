@@ -1,0 +1,39 @@
+1
+00:00:00,480 --> 00:00:03,692
+A new agent session can bring back an old question.
+
+2
+00:00:03,872 --> 00:00:05,689
+What did we decide last time?
+
+3
+00:00:07,047 --> 00:00:08,374
+Meet WhyLedger.
+
+4
+00:00:08,554 --> 00:00:18,787
+Say, save this exchange. WhyLedger keeps the original words, the conversation date, and the source. In this demo, the team confirmed PDF for the pilot.
+
+5
+00:00:20,147 --> 00:00:22,154
+In a fresh session, ask again.
+
+6
+00:00:22,334 --> 00:00:30,995
+WhyLedger returns the original evidence. The PDF decision is still confirmed. The newer question about CSV is open.
+
+7
+00:00:32,347 --> 00:00:35,197
+Exact terms use SQLite's keyword index.
+
+8
+00:00:35,377 --> 00:00:44,027
+For a paraphrase, hybrid search compares the query with embeddings saved earlier. The original exchanges stay in a local database.
+
+9
+00:00:45,380 --> 00:00:47,759
+One repository. One ledger.
+
+10
+00:00:47,939 --> 00:00:53,816
+Give your coding agent the AGENTS.md file. Then say, use AGENTS.md.
